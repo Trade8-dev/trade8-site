@@ -1,7 +1,11 @@
 ---
-sidebar_position: 7
+sidebar_position: 1
+title: "Trade8:Pnl - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Trade8-dev/trade8-pnl/edit/main/PRODUCT.md
 ---
-
 # Trade8:Pnl - day profit & loss
 
 The day profit-and-loss engine: a pure bus consumer that rebuilds
@@ -16,13 +20,4 @@ positions and P&L deterministically from fill events
   arrive; the app's positions surface reads it.
 - **Day boundaries** - the trading day closes through scheduled
   platform work; opening balances carry to the next session.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/pnl/) - the maintainer's README in the consolidated reference section.
 

@@ -1,7 +1,11 @@
 ---
-sidebar_position: 6
+sidebar_position: 1
+title: "Trade8:Bars - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Trade8-dev/trade8-bars/edit/main/PRODUCT.md
 ---
-
 # Trade8:Bars - OHLCV aggregation
 
 The bar-aggregation engine: it consumes consolidated trade prints
@@ -17,13 +21,4 @@ intervals - 1s, 1m, 5m, 15m, 1h, 1d - serving both live charting
   series for backtesting and analytics.
 - **Deterministic aggregation** - the same prints always produce the
   same bars; corrections replay cleanly.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/bars/) - the maintainer's README in the consolidated reference section.
 

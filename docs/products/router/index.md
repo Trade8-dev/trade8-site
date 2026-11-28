@@ -1,7 +1,11 @@
 ---
-sidebar_position: 3
+sidebar_position: 1
+title: "Trade8:Router - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Trade8-dev/trade8-router/edit/main/PRODUCT.md
 ---
-
 # Trade8:Router - broker connectivity
 
 All outbound broker connectivity: it consumes routed orders from
@@ -20,13 +24,4 @@ as events.
 - **Fill reporting** - every execution reports
   `trade8:router:fill:executed`; Pnl and the blotter consume the same
   event stream.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/router/) - the maintainer's README in the consolidated reference section.
 

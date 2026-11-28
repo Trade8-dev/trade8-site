@@ -1,7 +1,11 @@
 ---
-sidebar_position: 4
+sidebar_position: 1
+title: "Trade8:Risk - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Trade8-dev/trade8-risk/edit/main/PRODUCT.md
 ---
-
 # Trade8:Risk - the pre-trade gate
 
 The synchronous, in-env pre-trade authorization gate: Desk calls it
@@ -19,13 +23,4 @@ limits - never after the fact.
 - **Limit management** - per-trader and per-account limits mutate
   through the admin surface and take effect immediately (live
   authorization, the platform's model, applied to market risk).
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/risk/) - the maintainer's README in the consolidated reference section.
 

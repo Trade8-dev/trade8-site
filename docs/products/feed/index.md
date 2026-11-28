@@ -1,7 +1,11 @@
 ---
-sidebar_position: 5
+sidebar_position: 1
+title: "Trade8:Feed - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Trade8-dev/trade8-feed/edit/main/PRODUCT.md
 ---
-
 # Trade8:Feed - market data
 
 The market-data tier: it ingests vendor quotes through pluggable
@@ -18,13 +22,4 @@ depth), and publishes to every consumer.
   one shape.
 - **Simulation** - the simulation adapter feeds deterministic test
   scenarios for strategy and P&L verification.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Architecture (DDD)](design) - the full document, harvested from the unit's repository at build time.
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/feed/) - the maintainer's README in the consolidated reference section.
 

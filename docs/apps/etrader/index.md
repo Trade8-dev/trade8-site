@@ -1,7 +1,11 @@
 ---
 sidebar_position: 1
+title: "eTrader - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Trade8-dev/trade8-etrader/edit/main/PRODUCT.md
 ---
-
 # eTrader - the professional trading app
 
 The professional trading experience: order-entry tickets, the
@@ -20,8 +24,4 @@ through the BFF proxy like every platform app.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Business rules (BRD)](business) - the full document, harvested from the unit's repository at build time.
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/etrader/) - the maintainer's README in the consolidated reference section.
 
