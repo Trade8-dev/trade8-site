@@ -41,7 +41,7 @@ custom_edit_url: https://github.com/Trade8-dev/trade8-risk/edit/main/BUSINESS.md
 | Market-halt enforcement | Halt mirror from feed events blocks orders in halted symbols |
 | Loss-ladder actions | Day-loss thresholds triggering close-only/disable transitions (and notify/flatten by the owning services) |
 | Limit administration | Runtime limit CRUD, effective immediately, fully audited |
-| Admin workspace | RFW pages: limits, traders, restrictions, levels, exposure |
+| Admin workspace | SDUI pages: limits, traders, restrictions, levels, exposure |
 | Verdict audit support | Deny traces persisted by Desk for regulatory review |
 
 ### What the service does NOT own (business boundary)

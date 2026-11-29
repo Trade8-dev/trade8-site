@@ -678,7 +678,7 @@
           }
         },
         "security": [],
-        "description": "Get admin ui.\n\nRFW definitions."
+        "description": "Get admin ui.\n\nSDUI definitions."
       }
     },
     "/v1/health": {
@@ -925,7 +925,7 @@
           "widgets": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/RemoteWidget"
+              "$ref": "#/components/schemas/SduiWidget"
             },
             "description": "The root widget tree."
           }
@@ -1286,7 +1286,7 @@
       },
       "PolicyModeBody": {
         "type": "object",
-        "description": "`POST /v1/admin/policy-sets/{mode}` body (RFW row actions).",
+        "description": "`POST /v1/admin/policy-sets/{mode}` body (SDUI row actions).",
         "required": [
           "policy_set_name"
         ],
@@ -1389,7 +1389,7 @@
       },
       "PolicySetRow": {
         "type": "object",
-        "description": "One policy set in the list view (the RFW row shape).",
+        "description": "One policy set in the list view (the SDUI row shape).",
         "required": [
           "id",
           "policy_set_name",
@@ -1412,7 +1412,7 @@
           },
           "id": {
             "type": "string",
-            "description": "The set name; doubles as the RFW row id."
+            "description": "The set name; doubles as the SDUI row id."
           },
           "mode": {
             "type": "string",
@@ -1734,7 +1734,7 @@
           }
         }
       },
-      "RemoteWidget": {
+      "SduiWidget": {
         "oneOf": [
           {
             "type": "object",
@@ -1746,9 +1746,9 @@
               "children": {
                 "type": "array",
                 "items": {
-                  "$ref": "#/components/schemas/RemoteWidget"
+                  "$ref": "#/components/schemas/SduiWidget"
                 },
-                "description": "Child widgets.\n\n`no_recursion` keeps the derive from forwarding the reference\ncollection back into [`RemoteWidget`]'s manual `ToSchema::schemas` -\nrecursion terminates at the `$ref` (see the RemoteWidget schema impl)."
+                "description": "Child widgets.\n\n`no_recursion` keeps the derive from forwarding the reference\ncollection back into [`SduiWidget`]'s manual `ToSchema::schemas` -\nrecursion terminates at the `$ref` (see the SduiWidget schema impl)."
               },
               "direction": {
                 "$ref": "#/components/schemas/ContainerDirection",
@@ -1969,9 +1969,9 @@
               "children": {
                 "type": "array",
                 "items": {
-                  "$ref": "#/components/schemas/RemoteWidget"
+                  "$ref": "#/components/schemas/SduiWidget"
                 },
-                "description": "Card body widgets (`no_recursion` - see [`RemoteWidget`])."
+                "description": "Card body widgets (`no_recursion` - see [`SduiWidget`])."
               },
               "subtitle": {
                 "type": [
@@ -2073,9 +2073,9 @@
               "children": {
                 "type": "array",
                 "items": {
-                  "$ref": "#/components/schemas/RemoteWidget"
+                  "$ref": "#/components/schemas/SduiWidget"
                 },
-                "description": "Child widgets (`no_recursion` - see [`RemoteWidget`])."
+                "description": "Child widgets (`no_recursion` - see [`SduiWidget`])."
               },
               "spacing": {
                 "type": "number",
@@ -2100,9 +2100,9 @@
               "children": {
                 "type": "array",
                 "items": {
-                  "$ref": "#/components/schemas/RemoteWidget"
+                  "$ref": "#/components/schemas/SduiWidget"
                 },
-                "description": "Child widgets (`no_recursion` - see [`RemoteWidget`])."
+                "description": "Child widgets (`no_recursion` - see [`SduiWidget`])."
               },
               "spacing": {
                 "type": "number",
@@ -2377,9 +2377,9 @@
           "children": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/RemoteWidget"
+              "$ref": "#/components/schemas/SduiWidget"
             },
-            "description": "Card body widgets (`no_recursion` - see [`RemoteWidget`])."
+            "description": "Card body widgets (`no_recursion` - see [`SduiWidget`])."
           },
           "subtitle": {
             "type": [
@@ -2440,9 +2440,9 @@
           "children": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/RemoteWidget"
+              "$ref": "#/components/schemas/SduiWidget"
             },
-            "description": "Child widgets (`no_recursion` - see [`RemoteWidget`])."
+            "description": "Child widgets (`no_recursion` - see [`SduiWidget`])."
           },
           "spacing": {
             "type": "number",
@@ -2461,9 +2461,9 @@
           "children": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/RemoteWidget"
+              "$ref": "#/components/schemas/SduiWidget"
             },
-            "description": "Child widgets.\n\n`no_recursion` keeps the derive from forwarding the reference\ncollection back into [`RemoteWidget`]'s manual `ToSchema::schemas` -\nrecursion terminates at the `$ref` (see the RemoteWidget schema impl)."
+            "description": "Child widgets.\n\n`no_recursion` keeps the derive from forwarding the reference\ncollection back into [`SduiWidget`]'s manual `ToSchema::schemas` -\nrecursion terminates at the `$ref` (see the SduiWidget schema impl)."
           },
           "direction": {
             "$ref": "#/components/schemas/ContainerDirection",
@@ -2723,9 +2723,9 @@
           "children": {
             "type": "array",
             "items": {
-              "$ref": "#/components/schemas/RemoteWidget"
+              "$ref": "#/components/schemas/SduiWidget"
             },
-            "description": "Child widgets (`no_recursion` - see [`RemoteWidget`])."
+            "description": "Child widgets (`no_recursion` - see [`SduiWidget`])."
           },
           "spacing": {
             "type": "number",
@@ -2797,7 +2797,7 @@
     },
     {
       "name": "trade8-admin",
-      "description": "Trade8 admin surface (RFW)"
+      "description": "Trade8 admin surface (SDUI)"
     },
     {
       "name": "policy",

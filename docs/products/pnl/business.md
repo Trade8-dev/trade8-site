@@ -38,7 +38,7 @@ custom_edit_url: https://github.com/Trade8-dev/trade8-pnl/edit/main/BUSINESS.md
 | Overnight carry | Session close writes opening balances for tomorrow; boot carries them in |
 | Overnight verification | Restored parked orders reconcile carried P&L; mismatches surface to ops |
 | Session close | Scheduled persist of all positions/resumes/summaries/balances |
-| Admin workspace | RFW pages: trader board, overnight reconciliation queue |
+| Admin workspace | SDUI pages: trader board, overnight reconciliation queue |
 
 ### What the service does NOT own (business boundary)
 

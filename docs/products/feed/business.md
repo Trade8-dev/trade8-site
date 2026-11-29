@@ -36,7 +36,7 @@ custom_edit_url: https://github.com/Trade8-dev/trade8-feed/edit/main/BUSINESS.md
 | Price alerts | Declarative rules (>, <, ≥, ≤ thresholds) evaluated on prints; fired-alert inbox + acknowledge |
 | Feed health | Per-link status (healthy/degraded/dead), silence-based classification, admin wall |
 | Vendor credential custody | Secret-reference-only link configuration |
-| Admin workspace | RFW pages: link wall, quote-source catalog, alert queue with ack |
+| Admin workspace | SDUI pages: link wall, quote-source catalog, alert queue with ack |
 | Simulation/replay | Deterministic recorded sessions for demos, tests, and cutover rehearsal |
 
 ### What the service does NOT own (business boundary)
