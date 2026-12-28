@@ -1565,7 +1565,7 @@
       },
       "HealthInfo": {
         "type": "object",
-        "description": "Liveness/build identity (OAPEC-9 typed body).",
+        "description": "Liveness/build identity (typed body).",
         "required": [
           "status",
           "service",
