@@ -145,5 +145,13 @@
       "href": "https://exchange8.dev/"
     }
   ],
-  "crossrefs": []
+  "crossrefs": [],
+  "ogCard": {
+    "motif": "candles",
+    "descriptor": [
+      "Order management and routing for desks:",
+      "risk before acceptance, P&L from fills."
+    ],
+    "footer": "Trading  ·  Order routing  ·  Pre-trade risk"
+  }
 }
